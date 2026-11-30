@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T19:44:29.509Z",
-  "count": 141,
+  "updatedAt": "2026-11-30T05:14:17.376Z",
+  "count": 143,
   "events": [
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/live_information/detail/43493",
@@ -1539,6 +1539,28 @@
       "sortDate": "2026-11-30T00:00:00",
       "venue": null,
       "detailUrl": "https://candytune.asobisystem.com/live_information/detail/40740",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/98058",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV テレビ朝日「START UP！ドリームエンタ」(立花琴未)",
+      "eventDate": "2026-11-30",
+      "sortDate": "2026-11-30T00:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/98058",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/98072",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV 「2026FNS歌謡祭第1夜 見どころSP相葉雅紀が徹底解説！」",
+      "eventDate": "2026-11-30 21:54",
+      "sortDate": "2026-11-30T21:54:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/98072",
       "publishedDate": null,
       "sourceId": "candy-tune"
     },
