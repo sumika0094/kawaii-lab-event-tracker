@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T00:41:01.837Z",
-  "count": 76,
+  "updatedAt": "2026-12-02T09:48:29.412Z",
+  "count": 81,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -234,6 +234,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98288",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV テレビ朝日「musicるTV」",
+      "eventDate": "2026-12-07 01:25",
+      "sortDate": "2026-12-07T01:25:00",
+      "venue": "musicru_tv SHARE BACK <iframe src=\"//b.y",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98288",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96195",
       "groupName": "FRUITS ZIPPER",
       "eventName": "RADIO RKKラジオ「あまねきのねえ、聞いて？」(仮)(月足)",
@@ -276,6 +287,28 @@
       "detailUrl": "https://sweetsteady.asobisystem.com/live_information/detail/46635",
       "publishedDate": null,
       "sourceId": "sweet-steady"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98289",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV 日テレ系『ヒューマングルメンタリー オモウマい店 4時間SP』(月足・松本)",
+      "eventDate": "2026-12-08 19:00",
+      "sortDate": "2026-12-08T19:00:00",
+      "venue": "omouma_CTV SHARE BACK <iframe src=\"//b.y",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98289",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98199",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV NHK『うたコン』",
+      "eventDate": "2026-12-08 19:57",
+      "sortDate": "2026-12-08T19:57:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98199",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/live_information/detail/40743",
@@ -472,6 +505,17 @@
       "sortDate": "2026-12-13T19:30:00",
       "venue": "mro_voice にて❤️FRUITS ZIPPER #月足天音ラジオ「あまね",
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96192",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98200",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV TBS「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」",
+      "eventDate": "2026-12-14 18:30",
+      "sortDate": "2026-12-14T18:30:00",
+      "venue": "TBSCDTV SHARE BACK <iframe src=\"//b.yjta",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98200",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
     },
@@ -815,6 +859,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/97197",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98224",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ『第68回 輝く！日本レコード大賞』",
+      "eventDate": "2026-12-30 17:30",
+      "sortDate": "2026-12-30T17:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98224",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96336",
