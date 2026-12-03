@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T09:48:29.412Z",
-  "count": 81,
+  "updatedAt": "2026-12-03T14:10:50.816Z",
+  "count": 85,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -122,6 +122,39 @@
       "detailUrl": "https://candytune.asobisystem.com/live_information/detail/45891",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/news/detail/98493",
+      "groupName": "KAWAII LAB.",
+      "eventName": "RADIO ラジオ日本『60TRY部』(佐藤)",
+      "eventDate": "2026-12-03 18:00",
+      "sortDate": "2026-12-03T18:00:00",
+      "venue": "try1422#KAWAIILAB#カワラボメイツ SHARE BACK 12",
+      "detailUrl": "https://kawaiilab.asobisystem.com/news/detail/98493",
+      "publishedDate": null,
+      "sourceId": "kawaii-lab"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98469",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ「ニンゲン観察バラエティ モニタリング」(川本・古澤・梅田)",
+      "eventDate": "2026-12-03 20:00",
+      "sortDate": "2026-12-03T20:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98469",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98470",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV 『MUSIC ON! TV』",
+      "eventDate": "2026-12-03 22:00",
+      "sortDate": "2026-12-03T22:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98470",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47519",
@@ -661,6 +694,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96201",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/live_information/detail/48258",
+      "groupName": "KAWAII LAB.",
+      "eventName": "EVENT ONE AND ONLY Vol.48 Xmas SP",
+      "eventDate": "2026-12-22 16:35",
+      "sortDate": "2026-12-22T16:35:00",
+      "venue": "Zepp Shinjuku 公演日 2026.12.22[TUE] 開催場所・会",
+      "detailUrl": "https://kawaiilab.asobisystem.com/live_information/detail/48258",
+      "publishedDate": null,
+      "sourceId": "kawaii-lab"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98001",
