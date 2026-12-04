@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T14:10:50.816Z",
-  "count": 85,
+  "updatedAt": "2026-12-04T12:07:16.830Z",
+  "count": 87,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -168,6 +168,17 @@
       "sourceId": "more-star"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/98567",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV KNBテレビ「ワンエフ」",
+      "eventDate": "2026-12-04 19:00",
+      "sortDate": "2026-12-04T19:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/98567",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96205",
       "groupName": "FRUITS ZIPPER",
       "eventName": "RADIO RKBラジオ「あまねきのねえ、聞いて？」(仮)(月足)",
@@ -210,6 +221,17 @@
       "detailUrl": "https://morestar.fanpla.jp/live_information/detail/47518",
       "publishedDate": null,
       "sourceId": "more-star"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98608",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV 沖縄テレビ(OTV)『アソガク！沖縄校』",
+      "eventDate": "2026-12-05 10:50",
+      "sortDate": "2026-12-05T10:50:00",
+      "venue": "asobisystemokinawa?si=-GoOUqLaQ1rgvZgV※1",
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98608",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/live_information/detail/42404",
