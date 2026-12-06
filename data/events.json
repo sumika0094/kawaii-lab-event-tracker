@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:42:20.011Z",
-  "count": 87,
+  "updatedAt": "2026-12-06T04:55:48.587Z",
+  "count": 89,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -377,6 +377,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47350",
+      "groupName": "MORE STAR",
+      "eventName": "LIVE ッスッゴイライブ-8th Annivarsry SP-",
+      "eventDate": "2026-12-10 11:15",
+      "sortDate": "2026-12-10T11:15:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/47350",
+      "publishedDate": null,
+      "sourceId": "more-star"
+    },
+    {
       "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/live_information/detail/47375",
       "groupName": "KAWAII LAB.",
       "eventName": "EVENT ッスッゴイライブ -8th Anniversary SP-",
@@ -388,13 +399,13 @@
       "sourceId": "kawaii-lab"
     },
     {
-      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47350",
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/48349",
       "groupName": "MORE STAR",
-      "eventName": "LIVE ッスッゴイライブ-8th Annivarsry SP-",
-      "eventDate": "2026-12-10 11:30",
-      "sortDate": "2026-12-10T11:30:00",
+      "eventName": "EVENT カワラボ楽曲カラオケPARTY特番",
+      "eventDate": "2026-12-10 21:00",
+      "sortDate": "2026-12-10T21:00:00",
       "venue": null,
-      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/47350",
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48349",
       "publishedDate": null,
       "sourceId": "more-star"
     },
@@ -564,6 +575,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47281",
+      "groupName": "MORE STAR",
+      "eventName": "LIVE MORE STAR 1st ANNIVERSARY LIVE「MORE and MORE」",
+      "eventDate": "2026-12-14 17:00",
+      "sortDate": "2026-12-14T17:00:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/47281",
+      "publishedDate": null,
+      "sourceId": "more-star"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98200",
       "groupName": "FRUITS ZIPPER",
       "eventName": "TV TBS「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」",
@@ -606,17 +628,6 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96196",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
-    },
-    {
-      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47281",
-      "groupName": "MORE STAR",
-      "eventName": "LIVE MORE STAR 1st ANNIVERSARY LIVE",
-      "eventDate": "2026-12-14 23:59",
-      "sortDate": "2026-12-14T23:59:00",
-      "venue": "Zepp Shinjuku (TOKYO)🎉2026 12.14 開催決定🎉",
-      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/47281",
-      "publishedDate": null,
-      "sourceId": "more-star"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96200",
@@ -727,6 +738,17 @@
       "detailUrl": "https://kawaiilab.asobisystem.com/live_information/detail/48258",
       "publishedDate": null,
       "sourceId": "kawaii-lab"
+    },
+    {
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/48348",
+      "groupName": "MORE STAR",
+      "eventName": "LIVE MORE STAR 単独ライブ 8th STAR~きらきらクリスマス会☆~",
+      "eventDate": "2026-12-22 17:00",
+      "sortDate": "2026-12-22T17:00:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48348",
+      "publishedDate": null,
+      "sourceId": "more-star"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98001",
