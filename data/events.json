@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T04:55:48.587Z",
-  "count": 89,
+  "updatedAt": "2026-12-06T19:42:16.150Z",
+  "count": 92,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -333,6 +333,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98711",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV 日本テレビ「ヒルナンデス！」(松本・月足)",
+      "eventDate": "2026-12-08 11:55",
+      "sortDate": "2026-12-08T11:55:00",
+      "venue": "hirunandes_4ntv SHARE BACK <iframe src=\"",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98711",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/46635",
       "groupName": "SWEET STEADY",
       "eventName": "LIVE 『SWEET STEADY 白石まゆみ BIRTHDAY LIVE 2026』",
@@ -663,6 +674,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/48370",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "EVENT クリスマス オンライン特典会(真中・月足・松本)",
+      "eventDate": "2026-12-17 21:00",
+      "sortDate": "2026-12-17T21:00:00",
+      "venue": null,
+      "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/48370",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/43909",
       "groupName": "SWEET STEADY",
       "eventName": "LIVE 『SWEET STEADY JAPAN TOUR 2026』",
@@ -672,6 +694,17 @@
       "detailUrl": "https://sweetsteady.asobisystem.com/live_information/detail/43909",
       "publishedDate": null,
       "sourceId": "sweet-steady"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/48371",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "EVENT クリスマス オンライン特典会(鎮西・早瀬・櫻井)",
+      "eventDate": "2026-12-18 21:00",
+      "sortDate": "2026-12-18T21:00:00",
+      "venue": null,
+      "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/48371",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96207",
