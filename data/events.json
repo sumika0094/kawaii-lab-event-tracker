@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T22:50:18.085Z",
-  "count": 93,
+  "updatedAt": "2026-12-09T08:39:43.537Z",
+  "count": 95,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -399,6 +399,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98997",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV 【再放送】MBS『ライバルたちがめっちゃ褒めてくる！~アイドル同士の本音レビューSP~』(櫻井)",
+      "eventDate": "2026-12-09 00:56",
+      "sortDate": "2026-12-09T00:56:00",
+      "venue": "chaipa_mbs SHARE BACK <iframe src=\"//b.y",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98997",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47350",
       "groupName": "MORE STAR",
       "eventName": "LIVE ッスッゴイライブ-8th Annivarsry SP-",
@@ -430,6 +441,17 @@
       "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48349",
       "publishedDate": null,
       "sourceId": "more-star"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98996",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV TBS 『ハマダ歌謡祭★オオカミ少年』 (真中・松本)",
+      "eventDate": "2026-12-11 19:00",
+      "sortDate": "2026-12-11T19:00:00",
+      "venue": "ookami_tbs SHARE BACK <iframe src=\"//b.y",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98996",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96206",
