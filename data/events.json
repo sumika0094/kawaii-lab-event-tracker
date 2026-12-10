@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T08:39:43.537Z",
-  "count": 95,
+  "updatedAt": "2026-12-10T01:59:45.543Z",
+  "count": 97,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -410,6 +410,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99064",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV 『MUSIC ON! TV』",
+      "eventDate": "2026-12-09 22:00",
+      "sortDate": "2026-12-09T22:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99064",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47350",
       "groupName": "MORE STAR",
       "eventName": "LIVE ッスッゴイライブ-8th Annivarsry SP-",
@@ -727,6 +738,17 @@
       "detailUrl": "https://sweetsteady.asobisystem.com/live_information/detail/43909",
       "publishedDate": null,
       "sourceId": "sweet-steady"
+    },
+    {
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/48519",
+      "groupName": "MORE STAR",
+      "eventName": "EVENT 🧡新井心菜生誕オン特🎂",
+      "eventDate": "2026-12-18 18:00",
+      "sortDate": "2026-12-18T18:00:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48519",
+      "publishedDate": null,
+      "sourceId": "more-star"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/48371",
