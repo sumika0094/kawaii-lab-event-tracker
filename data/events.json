@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T01:59:45.543Z",
-  "count": 97,
+  "updatedAt": "2026-12-11T05:01:07.574Z",
+  "count": 109,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -267,6 +267,17 @@
       "sourceId": "cutie-street"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99171",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV BS-TBS『SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP』",
+      "eventDate": "2026-12-06 11:00",
+      "sortDate": "2026-12-06T11:00:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99171",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/live_information/detail/47302",
       "groupName": "KAWAII LAB.",
       "eventName": "EVENT らぶちゃんと！vol.4",
@@ -399,6 +410,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99173",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV MBS『リポビタンD presents すいすて花の全力応援団』",
+      "eventDate": "2026-12-09 00:26",
+      "sortDate": "2026-12-09T00:26:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99173",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98997",
       "groupName": "FRUITS ZIPPER",
       "eventName": "TV 【再放送】MBS『ライバルたちがめっちゃ褒めてくる！~アイドル同士の本音レビューSP~』(櫻井)",
@@ -454,6 +476,17 @@
       "sourceId": "more-star"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/48542",
+      "groupName": "SWEET STEADY",
+      "eventName": "EVENT 『Pontaパス Listen with #2』",
+      "eventDate": "2026-12-11 18:00",
+      "sortDate": "2026-12-11T18:00:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/live_information/detail/48542",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98996",
       "groupName": "FRUITS ZIPPER",
       "eventName": "TV TBS 『ハマダ歌謡祭★オオカミ少年』 (真中・松本)",
@@ -498,6 +531,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99175",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV フジテレビ 『SWEET STEADYのSWEETEST STORY』",
+      "eventDate": "2026-12-12",
+      "sortDate": "2026-12-12T00:00:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99175",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98005",
       "groupName": "FRUITS ZIPPER",
       "eventName": "TV テレビ東京「たべるししゃべるし」シーズン2(鎮西)",
@@ -507,6 +551,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98005",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99176",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV テレビ東京系列『しまじろうのわお！』",
+      "eventDate": "2026-12-12 08:30",
+      "sortDate": "2026-12-12T08:30:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99176",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
     },
     {
       "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/live_information/detail/44571",
@@ -674,6 +729,17 @@
       "sourceId": "cutie-street"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99177",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV TBS『CDTVライブ！ライブ！クリスマスラブソングFes』",
+      "eventDate": "2026-12-14 19:00",
+      "sortDate": "2026-12-14T19:00:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99177",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96196",
       "groupName": "FRUITS ZIPPER",
       "eventName": "RADIO RKKラジオ「あまねきのねえ、聞いて？」(仮)(月足)",
@@ -707,6 +773,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99211",
+      "groupName": "CANDY TUNE",
+      "eventName": "MAGAZINE 「週刊文春」最新号 (2026年12月17日号) (立花琴未)",
+      "eventDate": "2026-12-17",
+      "sortDate": "2026-12-17T00:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99211",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/46190",
       "groupName": "FRUITS ZIPPER",
       "eventName": "LIVE FRUITS ZIPPER 早瀬ノエル 生誕祭 2026",
@@ -716,6 +793,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/46190",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99248",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ『ニンゲン観察バラエティ モニタリング』",
+      "eventDate": "2026-12-17 18:30",
+      "sortDate": "2026-12-17T18:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99248",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/48370",
@@ -782,6 +870,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98006",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99178",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV テレビ東京系列『しまじろうのわお！』",
+      "eventDate": "2026-12-19 08:30",
+      "sortDate": "2026-12-19T08:30:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99178",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96193",
@@ -883,6 +982,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99180",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV テレビ朝日「ミュージックステーション SUPER LIVE 2026」",
+      "eventDate": "2026-12-25 16:30",
+      "sortDate": "2026-12-25T16:30:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99180",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
+    },
+    {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/97775",
       "groupName": "CUTIE STREET",
       "eventName": "TV テレビ朝日『ミュージックステーション SUPERLIVE 2026』",
@@ -914,6 +1024,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/46325",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99179",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV テレビ東京系列『しまじろうのわお！』",
+      "eventDate": "2026-12-26 08:30",
+      "sortDate": "2026-12-26T08:30:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99179",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
     },
     {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/47682",
@@ -1035,6 +1156,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/97197",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99182",
+      "groupName": "SWEET STEADY",
+      "eventName": "TV TBS『第68回 輝く！日本レコード大賞』",
+      "eventDate": "2026-12-30 17:30",
+      "sortDate": "2026-12-30T17:30:00",
+      "venue": null,
+      "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99182",
+      "publishedDate": null,
+      "sourceId": "sweet-steady"
     },
     {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/98224",
