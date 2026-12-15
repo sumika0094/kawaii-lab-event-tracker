@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T02:58:00.353Z",
-  "count": 111,
+  "updatedAt": "2026-12-15T09:11:02.707Z",
+  "count": 115,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -696,6 +696,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99606",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV テレビ朝日「START UP！ドリームエンタ」",
+      "eventDate": "2026-12-14",
+      "sortDate": "2026-12-14T00:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99606",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/47281",
       "groupName": "MORE STAR",
       "eventName": "LIVE MORE STAR 1st ANNIVERSARY LIVE「MORE and MORE」",
@@ -782,6 +793,28 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99481",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99624",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV FTV「福島で、音楽フェスを。LIVE AZUMA 2026」",
+      "eventDate": "2026-12-15 20:00",
+      "sortDate": "2026-12-15T20:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99624",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99625",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV 「Battle Spirits [Re] 絶海の空」(宮野静)",
+      "eventDate": "2026-12-15 23:00",
+      "sortDate": "2026-12-15T23:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99625",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/live_information/detail/45890",
@@ -914,6 +947,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96193",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99590",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ『CDTV ライブ！ライブ！クリスマス年間ランキングFes. 』",
+      "eventDate": "2026-12-21 18:00",
+      "sortDate": "2026-12-21T18:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99590",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96197",
