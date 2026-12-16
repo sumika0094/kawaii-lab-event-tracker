@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T09:11:02.707Z",
-  "count": 115,
+  "updatedAt": "2026-12-16T05:25:54.522Z",
+  "count": 128,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -267,6 +267,17 @@
       "sourceId": "cutie-street"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99734",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO 「CANDY TUNE 桐原美月の青色RADIO」",
+      "eventDate": "2026-12-06 11:00",
+      "sortDate": "2026-12-06T11:00:00",
+      "venue": "lucky-ibaraki.com📱 http://lucky-ibaraki",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99734",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/news/detail/99171",
       "groupName": "SWEET STEADY",
       "eventName": "TV BS-TBS『SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP』",
@@ -298,6 +309,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96190",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99735",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-06 21:00",
+      "sortDate": "2026-12-06T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99735",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98288",
@@ -641,6 +663,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99732",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO 「CANDY TUNE 桐原美月の青色RADIO」",
+      "eventDate": "2026-12-13 11:00",
+      "sortDate": "2026-12-13T11:00:00",
+      "venue": "lucky-ibaraki.com📱 http://lucky-ibaraki",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99732",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/46636",
       "groupName": "SWEET STEADY",
       "eventName": "LIVE 『KAWAII LAB. Christmas SESSION 2026』",
@@ -694,6 +727,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96192",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99733",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-13 21:00",
+      "sortDate": "2026-12-13T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99733",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99606",
@@ -795,6 +839,17 @@
       "sourceId": "cutie-street"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/live_information/detail/48775",
+      "groupName": "CUTIE STREET",
+      "eventName": "EVENT 『古澤里紗 生誕オンライン特典会』",
+      "eventDate": "2026-12-15 15:00",
+      "sortDate": "2026-12-15T15:00:00",
+      "venue": "CUTIE STREET YouTube️🎀生誕衣装で登場️︎︎🎀▼商品情報",
+      "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/48775",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99624",
       "groupName": "CANDY TUNE",
       "eventName": "TV FTV「福島で、音楽フェスを。LIVE AZUMA 2026」",
@@ -837,6 +892,28 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99211",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99671",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ『ラヴィット！』",
+      "eventDate": "2026-12-17 08:00",
+      "sortDate": "2026-12-17T08:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99671",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/live_information/detail/48776",
+      "groupName": "CUTIE STREET",
+      "eventName": "EVENT 『CUTIE STREET クリスマス オンライン特典会』",
+      "eventDate": "2026-12-17 12:30",
+      "sortDate": "2026-12-17T12:30:00",
+      "venue": "CUTIE STREET YouTube今回は…👗🎅『クリスマス衣装 202",
+      "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/48776",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/46190",
@@ -938,6 +1015,17 @@
       "sourceId": "sweet-steady"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99737",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO 「CANDY TUNE 桐原美月の青色RADIO」",
+      "eventDate": "2026-12-20 11:00",
+      "sortDate": "2026-12-20T11:00:00",
+      "venue": "lucky-ibaraki.com📱 http://lucky-ibaraki",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99737",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96193",
       "groupName": "FRUITS ZIPPER",
       "eventName": "RADIO MROラジオ「あまねきのねえ、聞いて？」(仮)(月足)",
@@ -947,6 +1035,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96193",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99736",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-20 21:00",
+      "sortDate": "2026-12-20T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99736",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99590",
@@ -982,6 +1081,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/live_information/detail/48770",
+      "groupName": "CUTIE STREET",
+      "eventName": "EVENT 『佐野愛花 生誕オンライン特典会』",
+      "eventDate": "2026-12-22 15:30",
+      "sortDate": "2026-12-22T15:30:00",
+      "venue": "CUTIE STREET YouTube▼詳細とご購入🛒https://suk",
+      "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/48770",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/live_information/detail/48258",
       "groupName": "KAWAII LAB.",
       "eventName": "EVENT ONE AND ONLY Vol.48 Xmas SP",
@@ -1002,6 +1112,17 @@
       "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48348",
       "publishedDate": null,
       "sourceId": "more-star"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/live_information/detail/48771",
+      "groupName": "CUTIE STREET",
+      "eventName": "EVENT 『板倉可奈 生誕オンライン特典会』",
+      "eventDate": "2026-12-22 18:00",
+      "sortDate": "2026-12-22T18:00:00",
+      "venue": "CUTIE STREET YouTube▼詳細とご購入🛒https://suk",
+      "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/48771",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98001",
@@ -1156,6 +1277,28 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96194",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99738",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-27 21:00",
+      "sortDate": "2026-12-27T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99739",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-27 21:00",
+      "sortDate": "2026-12-27T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99739",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96198",
