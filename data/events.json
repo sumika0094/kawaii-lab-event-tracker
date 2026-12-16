@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T05:25:54.522Z",
-  "count": 128,
+  "updatedAt": "2026-12-16T20:38:13.701Z",
+  "count": 131,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -894,6 +894,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99793",
+      "groupName": "CUTIE STREET",
+      "eventName": "MAGAZINE 『LARME 071 Winter2027』",
+      "eventDate": "2026-12-17",
+      "sortDate": "2026-12-17T00:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99793",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99671",
       "groupName": "CUTIE STREET",
       "eventName": "TV TBSテレビ『ラヴィット！』",
@@ -1013,6 +1024,17 @@
       "detailUrl": "https://sweetsteady.asobisystem.com/news/detail/99178",
       "publishedDate": null,
       "sourceId": "sweet-steady"
+    },
+    {
+      "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/48835",
+      "groupName": "MORE STAR",
+      "eventName": "EVENT KAWAII LAB.クリスマス衣装2026 オンライン特典会",
+      "eventDate": "2026-12-20 10:30",
+      "sortDate": "2026-12-20T10:30:00",
+      "venue": "MORE STAR YouTube🎯ビンゴはどなたでもご応募可能です🎁▼抽選",
+      "detailUrl": "https://morestar.fanpla.jp/live_information/detail/48835",
+      "publishedDate": null,
+      "sourceId": "more-star"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99737",
@@ -1189,6 +1211,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/97775",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "MORE STAR__https://morestar.fanpla.jp/news/detail/99776",
+      "groupName": "MORE STAR",
+      "eventName": "TV テレビ朝日『ミュージックステーション SUPERLIVE 2026』",
+      "eventDate": "2026-12-25 16:30",
+      "sortDate": "2026-12-25T16:30:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/news/detail/99776",
+      "publishedDate": null,
+      "sourceId": "more-star"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96208",
