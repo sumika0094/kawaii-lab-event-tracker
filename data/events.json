@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T03:58:02.200Z",
-  "count": 131,
+  "updatedAt": "2026-12-17T17:28:54.503Z",
+  "count": 132,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1180,6 +1180,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99883",
+      "groupName": "CANDY TUNE",
+      "eventName": "WEB 放課後きゃんちゅー部 ＃15",
+      "eventDate": "2026-12-24 19:00",
+      "sortDate": "2026-12-24T19:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99883",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/97933",
       "groupName": "CANDY TUNE",
       "eventName": "TV 「ミュージックステーション SUPERLIVE 2026」",
@@ -1312,17 +1323,6 @@
       "sourceId": "fruits-zipper"
     },
     {
-      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99738",
-      "groupName": "CANDY TUNE",
-      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
-      "eventDate": "2026-12-27 21:00",
-      "sortDate": "2026-12-27T21:00:00",
-      "venue": null,
-      "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
-      "publishedDate": null,
-      "sourceId": "candy-tune"
-    },
-    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99739",
       "groupName": "CANDY TUNE",
       "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
@@ -1330,6 +1330,17 @@
       "sortDate": "2026-12-27T21:00:00",
       "venue": null,
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99739",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99738",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO TOKYO FM 「CANDY TUNE TOKYO CANDY NIGHT」",
+      "eventDate": "2026-12-27 21:00",
+      "sortDate": "2026-12-27T21:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
       "publishedDate": null,
       "sourceId": "candy-tune"
     },
