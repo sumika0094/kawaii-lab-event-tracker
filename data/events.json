@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T17:28:54.503Z",
-  "count": 132,
+  "updatedAt": "2026-12-18T03:17:46.451Z",
+  "count": 133,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1343,6 +1343,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99908",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV 日本テレビ『発表！今年イチバン聴いた歌~年間ミュージックアワード 2026~』",
+      "eventDate": "2026-12-28 17:30",
+      "sortDate": "2026-12-28T17:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99908",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96198",
