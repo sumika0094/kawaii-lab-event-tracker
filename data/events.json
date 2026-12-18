@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T03:17:46.451Z",
-  "count": 133,
+  "updatedAt": "2026-12-18T17:09:06.583Z",
+  "count": 138,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -883,6 +883,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99929",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "MAGAZINE 『LARME』071 Winter 2027(松本)",
+      "eventDate": "2026-12-17",
+      "sortDate": "2026-12-17T00:00:00",
+      "venue": "larmemagazine SHARE BACK <iframe src=\"//",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99929",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99211",
       "groupName": "CANDY TUNE",
       "eventName": "MAGAZINE 「週刊文春」最新号 (2026年12月17日号) (立花琴未)",
@@ -1026,6 +1037,17 @@
       "sourceId": "sweet-steady"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/48874",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "EVENT 集まれ☆ふるっぱー！#33",
+      "eventDate": "2026-12-19 20:00",
+      "sortDate": "2026-12-19T20:00:00",
+      "venue": null,
+      "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/48874",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "MORE STAR__https://morestar.fanpla.jp/live_information/detail/48835",
       "groupName": "MORE STAR",
       "eventName": "EVENT KAWAII LAB.クリスマス衣装2026 オンライン特典会",
@@ -1068,6 +1090,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99736",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99931",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV TBS「CDTVライブ！ライブ！クリスマス年間ランキングFes.」",
+      "eventDate": "2026-12-21 18:00",
+      "sortDate": "2026-12-21T18:00:00",
+      "venue": "TBSCDTV SHARE BACK <iframe src=\"//b.yjta",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99931",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99590",
@@ -1145,6 +1178,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/48771",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99932",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "MAGAZINE 『ViVi 2月号』(鎮西)",
+      "eventDate": "2026-12-23",
+      "sortDate": "2026-12-23T00:00:00",
+      "venue": "vivi_magazine SHARE BACK <iframe src=\"//",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99932",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98001",
@@ -1343,6 +1387,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99928",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV 日本テレビ系『発表！今年イチバン聴いた歌 ~年間ミュージックアワード 2026~』",
+      "eventDate": "2026-12-28 17:30",
+      "sortDate": "2026-12-28T17:30:00",
+      "venue": "musicday_ntv SHARE BACK <iframe src=\"//b",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99928",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/99908",
