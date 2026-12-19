@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T17:09:06.583Z",
-  "count": 138,
+  "updatedAt": "2026-12-19T03:10:57.433Z",
+  "count": 139,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -969,6 +969,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/live_information/detail/48370",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100027",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV CBCテレビ「お歌詞もぐもぐ」(福山梨乃・南なつ)",
+      "eventDate": "2026-12-18",
+      "sortDate": "2026-12-18T00:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100027",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "SWEET STEADY__https://sweetsteady.asobisystem.com/live_information/detail/43909",
