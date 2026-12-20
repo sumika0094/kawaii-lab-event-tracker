@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T02:55:05.305Z",
-  "count": 141,
+  "updatedAt": "2026-12-20T16:33:24.397Z",
+  "count": 142,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1121,6 +1121,17 @@
       "sortDate": "2026-12-20T21:00:00",
       "venue": null,
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99736",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99739",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV NTV「Oha!4 NEWS LIVE」(小川奈々子・南なつ)",
+      "eventDate": "2026-12-21 04:30",
+      "sortDate": "2026-12-21T04:30:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/99739",
       "publishedDate": null,
       "sourceId": "candy-tune"
     },
