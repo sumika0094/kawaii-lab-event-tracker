@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:13:32.739Z",
-  "count": 142,
+  "updatedAt": "2026-12-21T20:38:23.702Z",
+  "count": 144,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1561,6 +1561,28 @@
       "sortDate": "2026-12-31T19:20:00",
       "venue": null,
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/96337",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100202",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV TBS「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」",
+      "eventDate": "2026-12-31 23:45",
+      "sortDate": "2026-12-31T23:45:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100202",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100199",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV TBSテレビ『CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027』",
+      "eventDate": "2026-12-31 23:45",
+      "sortDate": "2026-12-31T23:45:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100199",
       "publishedDate": null,
       "sourceId": "cutie-street"
     }
