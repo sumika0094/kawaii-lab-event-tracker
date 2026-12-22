@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:55:43.370Z",
-  "count": 146,
+  "updatedAt": "2026-12-22T18:32:53.313Z",
+  "count": 148,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1169,6 +1169,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/100290",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "MAGAZINE 『JUNON 2月号』(真中)",
+      "eventDate": "2026-12-22",
+      "sortDate": "2026-12-22T00:00:00",
+      "venue": "JUNON_jp SHARE BACK <iframe src=\"//b.yjt",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/100290",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96201",
       "groupName": "FRUITS ZIPPER",
       "eventName": "RADIO MBSラジオ「あまねきのねえ、聞いて？」(仮)(月足)",
@@ -1235,17 +1246,6 @@
       "sourceId": "candy-tune"
     },
     {
-      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99932",
-      "groupName": "FRUITS ZIPPER",
-      "eventName": "MAGAZINE 『ViVi 2月号』(鎮西)",
-      "eventDate": "2026-12-23",
-      "sortDate": "2026-12-23T00:00:00",
-      "venue": "vivi_magazine SHARE BACK <iframe src=\"//",
-      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99932",
-      "publishedDate": null,
-      "sourceId": "fruits-zipper"
-    },
-    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98001",
       "groupName": "FRUITS ZIPPER",
       "eventName": "MAGAZINE Ray 2月号(櫻井)",
@@ -1253,6 +1253,17 @@
       "sortDate": "2026-12-23T00:00:00",
       "venue": null,
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/98001",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99932",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "MAGAZINE 『ViVi 2月号』(鎮西)",
+      "eventDate": "2026-12-23",
+      "sortDate": "2026-12-23T00:00:00",
+      "venue": "vivi_magazine SHARE BACK <iframe src=\"//",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/99932",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
     },
@@ -1585,6 +1596,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/96337",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/100287",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV TBS「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」",
+      "eventDate": "2026-12-31 23:45",
+      "sortDate": "2026-12-31T23:45:00",
+      "venue": "TBSCDTV SHARE BACK <iframe src=\"//b.yjta",
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/100287",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100202",
