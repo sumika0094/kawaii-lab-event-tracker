@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T18:32:53.313Z",
-  "count": 148,
+  "updatedAt": "2026-12-23T04:05:21.502Z",
+  "count": 150,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1268,6 +1268,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100411",
+      "groupName": "CANDY TUNE",
+      "eventName": "MAGAZINE 「CanCam」2月号 (立花琴未)",
+      "eventDate": "2026-12-23",
+      "sortDate": "2026-12-23T00:00:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100411",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100207",
       "groupName": "CUTIE STREET",
       "eventName": "TV テレビ東京『KAWAII FARM』",
@@ -1297,6 +1308,17 @@
       "sortDate": "2026-12-24T00:00:00",
       "venue": "rinomaru_ SHARE BACK 12 24 [THU] OTHER \ud83e",
       "detailUrl": "https://candytune.asobisystem.com/news/detail/91604",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100408",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV NTV「Oha!4 NEWS LIVE」(福山梨乃・桐原美月)",
+      "eventDate": "2026-12-24 04:30",
+      "sortDate": "2026-12-24T04:30:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100408",
       "publishedDate": null,
       "sourceId": "candy-tune"
     },
