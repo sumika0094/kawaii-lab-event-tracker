@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T04:05:21.502Z",
-  "count": 150,
+  "updatedAt": "2026-12-23T18:27:48.971Z",
+  "count": 152,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -131,6 +131,17 @@
       "sortDate": "2026-12-03T18:00:00",
       "venue": "try1422#KAWAIILAB#カワラボメイツ SHARE BACK 12",
       "detailUrl": "https://kawaiilab.asobisystem.com/news/detail/98493",
+      "publishedDate": null,
+      "sourceId": "kawaii-lab"
+    },
+    {
+      "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/news/detail/100423",
+      "groupName": "KAWAII LAB.",
+      "eventName": "RADIO ラジオ日本『60TRY部』(山下)",
+      "eventDate": "2026-12-03 18:00",
+      "sortDate": "2026-12-03T18:00:00",
+      "venue": "try1422#KAWAIILAB#カワラボメイツ SHARE BACK 12",
+      "detailUrl": "https://kawaiilab.asobisystem.com/news/detail/100423",
       "publishedDate": null,
       "sourceId": "kawaii-lab"
     },
@@ -1321,6 +1332,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/100408",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100497",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV NHK『ほっとニュース北海道』",
+      "eventDate": "2026-12-24 18:10",
+      "sortDate": "2026-12-24T18:10:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100497",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99883",
