@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T04:12:34.633Z",
-  "count": 152,
+  "updatedAt": "2026-12-24T18:06:41.768Z",
+  "count": 159,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -331,6 +331,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99735",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100574",
+      "groupName": "CUTIE STREET",
+      "eventName": "RADIO TOKYO FM『CUTIE STREET♡ KAWAII MAKERラジオ』(板倉・川本)",
+      "eventDate": "2026-12-06 21:30",
+      "sortDate": "2026-12-06T21:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100574",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/98288",
@@ -751,6 +762,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100572",
+      "groupName": "CUTIE STREET",
+      "eventName": "RADIO TOKYO FM『CUTIE STREET♡ KAWAII MAKERラジオ』(板倉・川本)",
+      "eventDate": "2026-12-13 21:30",
+      "sortDate": "2026-12-13T21:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100572",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99606",
       "groupName": "CANDY TUNE",
       "eventName": "TV テレビ朝日「START UP！ドリームエンタ」",
@@ -1136,6 +1158,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100568",
+      "groupName": "CUTIE STREET",
+      "eventName": "RADIO TOKYO FM『CUTIE STREET♡ KAWAII MAKERラジオ』(真鍋・桜庭)",
+      "eventDate": "2026-12-20 21:30",
+      "sortDate": "2026-12-20T21:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100568",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/99739",
       "groupName": "CANDY TUNE",
       "eventName": "TV NTV「Oha!4 NEWS LIVE」(小川奈々子・南なつ)",
@@ -1356,6 +1389,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/100664",
+      "groupName": "FRUITS ZIPPER",
+      "eventName": "TV テレビ朝日「ミュージックステーション SUPERLIVE 2026」",
+      "eventDate": "2026-12-25 16:30",
+      "sortDate": "2026-12-25T16:30:00",
+      "venue": null,
+      "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/100664",
+      "publishedDate": null,
+      "sourceId": "fruits-zipper"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/97933",
       "groupName": "CANDY TUNE",
       "eventName": "TV 「ミュージックステーション SUPERLIVE 2026」",
@@ -1444,6 +1488,17 @@
       "sourceId": "sweet-steady"
     },
     {
+      "id": "MORE STAR__https://morestar.fanpla.jp/news/detail/100652",
+      "groupName": "MORE STAR",
+      "eventName": "WEB 『キラッと！もあすた #16』",
+      "eventDate": "2026-12-26 15:00",
+      "sortDate": "2026-12-26T15:00:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/news/detail/100652",
+      "publishedDate": null,
+      "sourceId": "more-star"
+    },
+    {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/live_information/detail/46912",
       "groupName": "CANDY TUNE",
       "eventName": "LIVE COUNTDOWN JAPAN 26/27",
@@ -1508,6 +1563,17 @@
       "detailUrl": "https://candytune.asobisystem.com/news/detail/99738",
       "publishedDate": null,
       "sourceId": "candy-tune"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100566",
+      "groupName": "CUTIE STREET",
+      "eventName": "RADIO TOKYO FM『CUTIE STREET♡ KAWAII MAKERラジオ』(真鍋・桜庭)",
+      "eventDate": "2026-12-27 21:30",
+      "sortDate": "2026-12-27T21:30:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100566",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/99928",
@@ -1673,6 +1739,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100199",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "MORE STAR__https://morestar.fanpla.jp/news/detail/100654",
+      "groupName": "MORE STAR",
+      "eventName": "TV TBS『CDTVライブ！ライブ！年越しカウントダウン Fes.2026→2027』",
+      "eventDate": "2026-12-31 23:45",
+      "sortDate": "2026-12-31T23:45:00",
+      "venue": null,
+      "detailUrl": "https://morestar.fanpla.jp/news/detail/100654",
+      "publishedDate": null,
+      "sourceId": "more-star"
     }
   ]
 }
