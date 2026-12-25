@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T18:06:41.768Z",
-  "count": 159,
+  "updatedAt": "2026-12-25T03:56:14.971Z",
+  "count": 161,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1389,6 +1389,17 @@
       "sourceId": "candy-tune"
     },
     {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100669",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV 雑誌『NYLON JAPAN 2027年2月号』(佐野・増田)",
+      "eventDate": "2026-12-25",
+      "sortDate": "2026-12-25T00:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100669",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/100664",
       "groupName": "FRUITS ZIPPER",
       "eventName": "TV テレビ朝日「ミュージックステーション SUPERLIVE 2026」",
@@ -1453,6 +1464,17 @@
       "detailUrl": "https://fruitszipper.asobisystem.com/news/detail/96208",
       "publishedDate": null,
       "sourceId": "fruits-zipper"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100694",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO RKBラジオ「あまねきのねえ、聞いて？」(仮) (立花琴未)",
+      "eventDate": "2026-12-25 23:30",
+      "sortDate": "2026-12-25T23:30:00",
+      "venue": "rkbr.jp📻 radikoはこちらhttps://radiko.jp/r_",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100694",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/live_information/detail/46325",
