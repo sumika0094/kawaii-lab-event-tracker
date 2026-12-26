@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:54:35.685Z",
-  "count": 161,
+  "updatedAt": "2026-12-26T17:10:23.388Z",
+  "count": 162,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1552,6 +1552,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/live_information/detail/46324",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100853",
+      "groupName": "CANDY TUNE",
+      "eventName": "TV NHK「#てれふく 」(立花琴未)",
+      "eventDate": "2026-12-27 04:30",
+      "sortDate": "2026-12-27T04:30:00",
+      "venue": null,
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100853",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
     },
     {
       "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100064",
