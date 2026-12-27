@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T17:10:23.388Z",
-  "count": 162,
+  "updatedAt": "2026-12-27T03:32:21.636Z",
+  "count": 163,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1629,6 +1629,17 @@
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/99908",
       "publishedDate": null,
       "sourceId": "cutie-street"
+    },
+    {
+      "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/news/detail/100863",
+      "groupName": "KAWAII LAB.",
+      "eventName": "TV テレビ東京『WBS(ワールドビジネスサテライト)』(月足・松本・真中)",
+      "eventDate": "2026-12-28 22:00",
+      "sortDate": "2026-12-28T22:00:00",
+      "venue": "wbs_tvtokyo#FRUITSZIPPER #ふるっぱー#フルーツジッパー",
+      "detailUrl": "https://kawaiilab.asobisystem.com/news/detail/100863",
+      "publishedDate": null,
+      "sourceId": "kawaii-lab"
     },
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/96198",
