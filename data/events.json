@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T03:58:11.487Z",
-  "count": 165,
+  "updatedAt": "2026-12-28T21:51:31.030Z",
+  "count": 166,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1748,6 +1748,17 @@
       "sortDate": "2026-12-30T17:30:00",
       "venue": null,
       "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/98224",
+      "publishedDate": null,
+      "sourceId": "cutie-street"
+    },
+    {
+      "id": "CUTIE STREET__https://cutiestreet.asobisystem.com/news/detail/100984",
+      "groupName": "CUTIE STREET",
+      "eventName": "TV NHK『まもなく紅白！今年もすごいぞスペシャル 2026』",
+      "eventDate": "2026-12-31 17:00",
+      "sortDate": "2026-12-31T17:00:00",
+      "venue": null,
+      "detailUrl": "https://cutiestreet.asobisystem.com/news/detail/100984",
       "publishedDate": null,
       "sourceId": "cutie-street"
     },
