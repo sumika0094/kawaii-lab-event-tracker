@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T17:40:14.289Z",
-  "count": 163,
+  "updatedAt": "2026-12-28T03:58:11.487Z",
+  "count": 165,
   "events": [
     {
       "id": "FRUITS ZIPPER__https://fruitszipper.asobisystem.com/news/detail/88260",
@@ -1653,6 +1653,17 @@
       "sourceId": "fruits-zipper"
     },
     {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100916",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO RKKラジオ(熊本放送)「あまねきのねえ、聞いて？」(仮) (立花琴未)",
+      "eventDate": "2026-12-28 23:30",
+      "sortDate": "2026-12-28T23:30:00",
+      "venue": "rkbr.jp📻RKKラジオはこちらhttps://radiko.jp/#!/",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100916",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
       "id": "KAWAII LAB.__https://kawaiilab.asobisystem.com/news/detail/56303",
       "groupName": "KAWAII LAB.",
       "eventName": "OTHER 💛FRUITS ZIPPER 早瀬ノエル BIRTHDAY💛",
@@ -1682,6 +1693,17 @@
       "sortDate": "2026-12-29T00:00:00",
       "venue": null,
       "detailUrl": "https://candytune.asobisystem.com/live_information/detail/47738",
+      "publishedDate": null,
+      "sourceId": "candy-tune"
+    },
+    {
+      "id": "CANDY TUNE__https://candytune.asobisystem.com/news/detail/100917",
+      "groupName": "CANDY TUNE",
+      "eventName": "RADIO MBSラジオ「あまねきのねえ、聞いて？」(仮) (立花琴未)",
+      "eventDate": "2026-12-29",
+      "sortDate": "2026-12-29T00:00:00",
+      "venue": "rkbr.jp📻MBSラジオはこちらhttps://radiko.jp/#!/",
+      "detailUrl": "https://candytune.asobisystem.com/news/detail/100917",
       "publishedDate": null,
       "sourceId": "candy-tune"
     },
